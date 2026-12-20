@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronospan"
+version = "1.0.0"
+description = "Strict date-range, duration and recurrence parser that rejects ambiguity instead of guessing"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+chronospan = "chronospan.cli:main"
+
+[tool.setuptools]
+packages = ["chronospan"]
